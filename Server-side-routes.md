@@ -13,10 +13,10 @@
 {
   [
     {
-      id: 2,
-      name: 'Apple',
-      price: ,
-      image:
+      "id": 2,
+      "name": 'Apple',
+      "price": 2.5,
+      "image": '/PATH'
     }
   ]
 }
@@ -33,8 +33,13 @@ The following error response(s) are sent:
 
 -- Calls db function `getFoodDetails`  
 
-```
-{}
+```json
+{
+  "id": ,
+  "name": ,
+  "price": ,
+  "image": '/PATH'
+}
 ```
 
 #### Error Handling 
