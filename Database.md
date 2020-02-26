@@ -8,7 +8,7 @@ Locations: `PATH`
 
 RETURNS Array of food Objects for a given month. Price is the mean of previous years for the selected month.
 
-```json
+```js
 {
   [
     {
@@ -31,7 +31,7 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
 
 RETURNS: food object for selected food and month
 
-```json
+```js
 {
   id: 1
   name: Apple
