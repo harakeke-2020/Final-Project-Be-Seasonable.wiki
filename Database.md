@@ -11,15 +11,15 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
 ```js
   [
     {
-      id: 1
-      name: 'Apple'
-      price: 1.25
+      id: 1,
+      name: 'Apple',
+      price: 1.25,
       image: '/path'
     },
     {
-      id:
-      name:
-      price:
+      id: 2
+      name: 'Banana',
+      price: 2.50,
       image: '/path'
     }
   ]
@@ -31,9 +31,9 @@ RETURNS: food object for selected food and month
 
 ```js
 {
-  id: 1
-  name: Apple
-  price: 1.25
+  id: 1,
+  name: Apple,
+  price: 1.25,
   image: '/path'
 }
 ```
