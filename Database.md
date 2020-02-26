@@ -1,4 +1,4 @@
-NB: ERD IMAGE HERE
+![](https://raw.githubusercontent.com/harakeke-2020/Final-Project-Be-Seasonable/master/ERD.png)
 
 ## Database Functions
 
