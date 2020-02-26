@@ -1,4 +1,4 @@
-# Component Architecture
+# Component Architecture for MVP
 
 ```
 <App/>
@@ -7,4 +7,21 @@
    - <FoodList />   '/'
       - <FoodItem />
    - <Footer />     '/'
+```
+
+# Component Architecture for Stretch
+
+```
+<App/>
+   - <Header />     '/'
+      - <Nav />
+   - <Waiting />    '/'
+   - <Error />    '/'
+   <Switch>
+    - <FoodList />   '/'
+       - <FoodItem /> 
+    - <FoodDetails />   '/:id'
+   <Switch />
+   - <Footer />     '/'
+
 ```
