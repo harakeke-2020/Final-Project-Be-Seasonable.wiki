@@ -17,7 +17,7 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       image: '/path'
     },
     {
-      id: 2
+      id: 2,
       name: 'Banana',
       price: 2.50,
       image: '/path'
