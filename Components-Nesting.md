@@ -1,6 +1,10 @@
+Front end React component nesting shown as below: 
+
 ```
 <App/>
-   - <Header />
-   - <FoodList />
+   - <Header />     '/'
+   - <Waiting />    '/'
+   - <FoodList />   '/'
       - <FoodItem />
+   - <Footer />     '/'
 ```
