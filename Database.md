@@ -39,4 +39,4 @@ RETURNS: food object for selected food and month
 ```
 # Notes on writing DB Functions
 
-!!! Be sure to convert reo_name as reoName in db functions.
+!!! Be sure to convert `reo_name` as `reoName` in db functions.
