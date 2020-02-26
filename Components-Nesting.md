@@ -1,6 +1,6 @@
 ```
-App
-   - Header
-   - FoodList
-      -FoodItem
+<App/>
+   - <Header />
+   - <FoodList />
+      - <FoodItem />
 ```
