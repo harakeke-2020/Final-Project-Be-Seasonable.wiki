@@ -9,7 +9,7 @@
 - Calls `getInSeasonFoods` db function  
 - The `getInSeason(months)` function gets joins food and price tables and returns an object with the following response structure: 
 
-```json
+```js
 {
   [
     {
@@ -35,10 +35,10 @@ The following error response(s) are sent:
 
 ```json
 {
-  "id": ,
-  "name": ,
-  "price": ,
-  "image": '/PATH'
+  id: ,
+  name: ,
+  price: ,
+  image: '/PATH'
 }
 ```
 
