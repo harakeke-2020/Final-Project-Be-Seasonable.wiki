@@ -4,17 +4,24 @@
 
 `PATH` 
 
-### GET `/api/v1/foods/:month`
+### GET `/api/v1/foods/:month`  
 
-- Calls `getInSeasonFoods` db function
-- The `getInSeason(months) tables and returns an object with the following response structure: 
+- Calls `getInSeasonFoods` db function  
+- The `getInSeason(months)` function gets joins food and price tables and returns an object with the following response structure: 
 
 ```json
 {
-    id: 2,
-    name: 'Beef',
+  [
+    {
+      id: 2,
+      name: 'Apple',
+      price: ,
+      image:
+    }
+  ]
 }
 ```
+
 #### Error Handling 
 
 The following error response(s) are sent:
@@ -22,7 +29,22 @@ The following error response(s) are sent:
 * ID not found in DB - status 404 response.
 * If you're having a great day - status 200 response.
 
-## BELOW IS JUST EXAMPLE TEXT TO REPLACE!
+### GET `api/v1/food/:id`  
+
+-- Calls db function `getFoodDetails`  
+
+```
+{}
+```
+
+#### Error Handling 
+
+The following error response(s) are sent:
+* database connection errors - status 500 response.
+* ID not found in DB - status 404 response.
+* If you're having a great day - status 200 response.
+
+# BELOW IS JUST EXAMPLE TEXT TO REPLACE!
 
 
 ### POST `/api/v1/foods`
@@ -57,8 +79,10 @@ The following error response(s) are sent:
 
 #### Error Handling 
 
-The following  error response(s) are sent:
-* database errors - status 500 response.
+The following error response(s) are sent:
+* database connection errors - status 500 response.
+* ID not found in DB - status 404 response.
+* If you're having a great day - status 200 response.
 
 ### PUT `/api/v1/foods/:id`
 
