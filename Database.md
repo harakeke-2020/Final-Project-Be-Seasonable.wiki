@@ -37,3 +37,6 @@ RETURNS: food object for selected food and month
   image: '/path'
 }
 ```
+# Notes on writing DB Functions
+
+!!! Be sure to convert reo_name as reoName in db functions.
