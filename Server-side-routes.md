@@ -13,10 +13,10 @@
 {
   [
     {
-      "id": 2,
-      "name": 'Apple',
+      "id": 1,
+      "name": "Apple",
       "price": 2.5,
-      "image": '/PATH'
+      "image": "/PATH"
     }
   ]
 }
@@ -35,10 +35,10 @@ The following error response(s) are sent:
 
 ```js
 {
-  "id": ,
-  "name": ,
-  "price": ,
-  "image": '/PATH'
+  "id": 1,
+  "name": "Apple",
+  "price": 2.5,
+  "image": "/PATH"
 }
 ```
 
