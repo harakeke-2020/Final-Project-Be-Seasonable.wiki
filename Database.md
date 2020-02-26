@@ -6,7 +6,8 @@ Locations: `PATH`
 
 `getInSeasonFoods(month)`
 RETURNS Array of food Objects for a given month. Price is the mean of previous years for the selected month.
-```{
+```js
+{
   [
     {
       id: 1
@@ -25,7 +26,8 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
 ```
 
 `getFoodDetails`
-```
+RETURNS: food object for selected food and month
+```js
 {
   id: 1
   name: Apple
