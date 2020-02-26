@@ -4,9 +4,11 @@ NB: ERD IMAGE HERE
 
 Locations: `PATH`
 
-`getInSeasonFoods(month)`
+`getInSeasonFoods(month)`  
+
 RETURNS Array of food Objects for a given month. Price is the mean of previous years for the selected month.
-```js
+
+```json
 {
   [
     {
@@ -25,9 +27,11 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
 }
 ```
 
-`getFoodDetails`
+`getFoodDetails`  
+
 RETURNS: food object for selected food and month
-```js
+
+```json
 {
   id: 1
   name: Apple
