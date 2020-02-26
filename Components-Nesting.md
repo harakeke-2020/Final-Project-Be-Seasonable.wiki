@@ -1,4 +1,4 @@
-Front end React component nesting shown as below: 
+# Component Architecture
 
 ```
 <App/>
