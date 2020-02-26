@@ -33,7 +33,7 @@ The following error response(s) are sent:
 
 -- Calls db function `getFoodDetails`  
 
-```json
+```js
 {
   id: ,
   name: ,
