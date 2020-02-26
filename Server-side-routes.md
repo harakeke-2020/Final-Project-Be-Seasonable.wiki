@@ -35,10 +35,10 @@ The following error response(s) are sent:
 
 ```js
 {
-  id: ,
-  name: ,
-  price: ,
-  image: '/PATH'
+  "id": ,
+  "name": ,
+  "price": ,
+  "image": '/PATH'
 }
 ```
 
