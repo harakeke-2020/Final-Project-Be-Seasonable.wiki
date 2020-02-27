@@ -11,15 +11,19 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
 ```js
   [
     {
-      id: 1,
-      name: 'Apple',
-      price: 1.25,
+      id: 2,
+      name: 'Avocados',
+      reoName: 'Awakato',
+      month: 2,
+      price: 8.26
       image: '/path'
     },
     {
-      id: 2,
-      name: 'Banana',
-      price: 2.50,
+      id: 3,
+      name: 'Bananas',
+      reoName: 'Panana',
+      month: 2,
+      price: 2.81,
       image: '/path'
     }
   ]
@@ -40,3 +44,5 @@ RETURNS: food object for selected food and month
 # Notes on writing DB Functions
 
 !!! Be sure to convert `reo_name` as `reoName` in db functions.
+!!! Used testEnvironment.js in db folder to create tests. 
+
