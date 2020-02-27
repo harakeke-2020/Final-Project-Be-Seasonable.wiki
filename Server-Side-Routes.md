@@ -25,8 +25,8 @@
 #### Error Handling 
 
 The following error response(s) are sent:
-* database connection errors - status 500 response.
-* ID not found in DB - status 404 response.
+* database connection errors - status 500 response and message "We had a problem getting in season foods. You can try refreshing the page"
+* month not found in DB - status 404 response.
 * If you're having a great day - status 200 response.
 
 ### GET `api/v1/food/:id`  
