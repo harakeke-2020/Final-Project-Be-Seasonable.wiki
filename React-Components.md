@@ -40,7 +40,7 @@ Async component that uses redux store `waiting` state to display a waiting indic
 
 ## Error Component
 
-### `/client/components/Error.jsx`
+#### Location: `/client/components/Error.jsx`
 
 The Error Component displays its message prop to the user if the error isn't false. The prop comes from the Redux's stores error property and therefore is a connected component. Tests in `Error.test.jsx` which use Jest-DOM & react testing-library. 
 
