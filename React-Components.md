@@ -26,6 +26,12 @@
 
 ```
 
+## FoodList and FoodItem components
+
+#### Location: `/client/components/FoodList.jsx` and `/client/components/FoodItem.jsx`  
+
+FoodList is an async component that use the getInSeasonFoods async action to call the redux store and make an api call to get the foods for this month. It passes that to a child component, FoodItem, which maps through returned foods and creates a list.
+
 ## Waiting Component 
 
 #### Location: `/client/components/Waiting.jsx` 
