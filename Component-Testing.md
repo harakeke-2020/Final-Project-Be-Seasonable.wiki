@@ -16,4 +16,4 @@ Redux testing will be needed after Redux is setup for the following components:
 Tests that Waiting.jsx Renders the gif placeholder while pending is true and that the component renders Null when pending is false'.
 
 ## /client/components/Error.test.jsx
-Tests that Waiting.jsx Renders the error message when error is true and that the component renders Null when error is false'.
+Tests that Error.jsx Renders the error message when error is true and that the component renders Null when error is false'.
