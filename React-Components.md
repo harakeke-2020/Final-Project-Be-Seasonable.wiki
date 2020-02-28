@@ -37,3 +37,11 @@ FoodList is an async component that use the getInSeasonFoods async action to cal
 #### Location: `/client/components/Waiting.jsx` 
 
 Async component that uses redux store `waiting` state to display a waiting indicator gif/svg while waiting for front end components to render. Tests in `Waiting.tests.js`, uses Jest-DOM & react testing-library.  
+
+## Error Component
+
+### `/client/components/Error.jsx`
+
+The Error Component displays its message prop to the user if the error isn't false. The prop comes from the Redux's stores error property and therefore is a connected component. Tests in `Error.test.jsx` which use Jest-DOM & react testing-library. 
+
+
