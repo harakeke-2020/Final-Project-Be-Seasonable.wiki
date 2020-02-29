@@ -16,7 +16,8 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       reoName: 'Awakato',
       month: 2,
       price: 8.26
-      image: '/path'
+      image: '/path',
+      nzGrown: true
     },
     {
       id: 3,
@@ -24,7 +25,8 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       reoName: 'Panana',
       month: 2,
       price: 2.81,
-      image: '/path'
+      image: '/path',
+      nzGrown: true
     }
   ]
 ```
@@ -38,7 +40,8 @@ RETURNS: food object for selected food and month
   id: 1,
   name: Apple,
   price: 1.25,
-  image: '/path'
+  image: '/path',
+  nzGrown: true
 }
 ```
 # Notes on writing DB Functions
