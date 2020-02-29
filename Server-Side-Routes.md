@@ -16,7 +16,9 @@
       "id": 1,
       "name": "Apple",
       "price": 2.5,
-      "image": "/PATH"
+      "image": "/PATH",
+      "reoName": "",
+      "nzGrown": true
     }
   ]
 }
@@ -38,7 +40,9 @@ The following error response(s) are sent:
   "id": 1,
   "name": "Apple",
   "price": 2.5,
-  "image": "/PATH"
+  "image": "/PATH",
+  "reoName": "",
+  "nzGrown"" true
 }
 ```
 
