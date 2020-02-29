@@ -16,7 +16,8 @@ const mockFoods = [
     price: 1.25,
     image: '/path',
     nzGrown: true
-
+    lastMonth: 8,
+    firstMonth: 2
   },
   {
     id: 2,
@@ -25,6 +26,8 @@ const mockFoods = [
     price: 2.50,
     image: '/path',
     nzGrown: true
+    lastMonth: 10,
+    firstMonth: 1
   }
 ]
 
