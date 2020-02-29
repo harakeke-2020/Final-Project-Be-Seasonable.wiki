@@ -15,10 +15,13 @@
     {
       "id": 1,
       "name": "Apple",
+      "reoName": "",
       "price": 2.5,
       "image": "/PATH",
-      "reoName": "",
-      "nzGrown": true
+      "nzGrown": true,
+      "lastMonth": 12,
+      "firstMonth": 1
+      
     }
   ]
 }
@@ -37,12 +40,14 @@ The following error response(s) are sent:
 
 ```js
 {
-  "id": 1,
-  "name": "Apple",
-  "price": 2.5,
-  "image": "/PATH",
-  "reoName": "",
-  "nzGrown"" true
+ "id": 1
+ "name":Apple,
+ "reoName": "",
+ "price": 2.5,
+ "image": "/PATH",
+ "nzGrown": true,
+ "lastMonth": 12,
+ "firstMonth": 1
 }
 ```
 
