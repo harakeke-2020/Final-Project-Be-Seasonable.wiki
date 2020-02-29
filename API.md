@@ -11,7 +11,8 @@
     name: 'Apple',
     reoName: 'āporo',
     price: 1.25,
-    image: '/path'
+    image: '/path',
+    nzGrown: true
 
   },
   {
@@ -19,7 +20,8 @@
     name: 'Banana',
     reoName: 'panana',
     price: 2.50,
-    image: '/path'
+    image: '/path',
+    nzGrown: true
   }
 ]
 
