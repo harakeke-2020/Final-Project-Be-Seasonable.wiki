@@ -36,8 +36,8 @@ The following error response(s) are sent:
 
 ### GET `api/v1/food/:id`  
 
--- Calls db function `getFoodDetails`
--- The function `getFoodDetails` gets joins food and price tables and returns an object with the following response structure:
+- Calls db function `getFoodDetails`
+- The function `getFoodDetails` gets joins food and price tables and returns an object with the following response structure:
 
 ```js
 {
