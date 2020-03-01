@@ -17,7 +17,11 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       month: 2,
       price: 8.26
       image: '/path',
-      nzGrown: true
+      nzGrown: true,
+      lastMonth: 7,
+      firstMonth: 3
+      details: ' Are good. '
+      
 
     },
     {
@@ -29,14 +33,15 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       image: '/path',
       nzGrown: true,
       lastMonth: 9,
-      firstMonth: 4
+      firstMonth: 4,
+      details: ' Yummy '
     }
   ]
 ```
 
 `getFoodDetails`  
 
-RETURNS: food object for selected food and month
+RETURNS: food object for selected food and month from foods and prices tables.
 
 ```js
 {
@@ -46,7 +51,8 @@ RETURNS: food object for selected food and month
   image: '/path',
   nzGrown: true
   lastMonth: 1,
-  firstMonth: 6
+  firstMonth: 6,
+  details: 'grown locally'
 }
 ```
 # Notes on writing DB Functions
