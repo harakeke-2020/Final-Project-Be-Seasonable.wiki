@@ -30,3 +30,5 @@
 
 
 ```
+`getFoodDetails(month, id)` takes month and id as a number and returns an array of objects with a name, price, image, last month and first month property. 
+
