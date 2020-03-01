@@ -57,3 +57,9 @@ This contains simple information about what our project is and how it works.
 #### Location: `/client/components/Menu.jsx`
 
 This component is visible on all routes. It has links to home and the about page.
+
+## FoodDetail component
+
+#### Location: `/client/components/FoodDetail.jsx`
+
+This component is only visible on the $apiUrl/:id  route. It shows detail for the selected food (average price, flags on ethical/enviro issues etc).  
