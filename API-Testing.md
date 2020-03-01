@@ -1,6 +1,6 @@
 # API Testing
 
-Use nock to mock localhost in `getInSeasonFoods` api call. 
+Use nock to mock localhost in `getInSeasonFoods` & `getFoodDetails`api calls. 
 
 ## Example test
 
