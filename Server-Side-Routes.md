@@ -48,6 +48,7 @@ The following error response(s) are sent:
  "nzGrown": true,
  "lastMonth": 12,
  "firstMonth": 1
+ "details": 'is good'
 }
 ```
 
