@@ -52,3 +52,8 @@ This component is visible on the /about route.
 
 This contains simple information about what our project is and how it works.
 
+## Menu component
+
+#### Location: `/client/components/Menu.jsx`
+
+This component is visible on all routes. It has links to home and the about page.
