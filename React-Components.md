@@ -56,7 +56,7 @@ This contains simple information about what our project is and how it works.
 
 #### Location: `/client/components/Menu.jsx`
 
-This component is visible on all routes. It has links to home and the about page.
+This component is visible on all routes. It has links to home and the about page. The home page link uses the redux store to ensure state is set back to current month when home is clicked.
 
 ## FoodDetail component
 
