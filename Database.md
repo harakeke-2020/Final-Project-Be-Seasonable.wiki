@@ -51,7 +51,7 @@ RETURNS: food object for selected month(month) and food(id) from joined foods an
   lastMonth: 1,
   firstMonth: 6,
   details: 'grown locally',
-  averagePrice: $2.50,
+  averagePrice: 2.5,
   infoLink: 'facts',
   chart: 'WNZOpEoBKRyz4hBh-kpiumjjAxI9LmsSz'
 }
