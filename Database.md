@@ -52,11 +52,21 @@ RETURNS: food object for selected food and month from foods and prices tables.
   nzGrown: true
   lastMonth: 1,
   firstMonth: 6,
-  details: 'grown locally'
+  details: 'grown locally',
+  image: '/apples.png',
+  infoLink: 'facts',
+  chart: 'WNZOpEoBKRyz4hBh-kpiumjjAxI9LmsSz'
 }
 ```
 # Notes on writing DB Functions
 
-!!! Be sure to convert `reo_name` as `reoName` in db functions.
+!!! Be sure to convert the following column names in the db functions:
+* `reo_name` as `reoName`
+* `nz_grown as nzGrown`
+* `last_month as lastMonth`
+* `first_month as firstMonth` 
+* `average_price as averagePrice`
+* `info_link as infoLink`
+
 !!! Used testEnvironment.js in db folder to create tests. 
 
