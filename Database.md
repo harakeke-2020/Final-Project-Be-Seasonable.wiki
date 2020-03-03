@@ -42,12 +42,12 @@ RETURNS: food object for selected month(month) and food(id) from joined foods an
 ```
 {
   id: 1,
-  name: Apple,
-  reoName: Aporo,
+  name: 'Apple',
+  reoName: 'Aporo',
   month: 2,
   price: 1.25,
   image: '/path',
-  nzGrown: true
+  nzGrown: true,
   lastMonth: 1,
   firstMonth: 6,
   details: 'grown locally',
