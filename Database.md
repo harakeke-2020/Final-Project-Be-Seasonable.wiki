@@ -37,7 +37,7 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
 
 `getFoodDetails(month, id)`  
 
-RETURNS: food object for selected food (from id) and month (from month) from joined foods and prices tables.
+RETURNS: food object for selected month(month) and food(id) from joined foods and prices tables.
 
 ```
 {
