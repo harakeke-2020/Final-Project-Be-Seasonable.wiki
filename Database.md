@@ -6,7 +6,7 @@ Locations: `PATH`
 
 `getInSeasonFoods(month)`  
 
-RETURNS Array of food Objects for a given month. Price is the mean of previous years for the selected month.
+RETURNS: Array of food Objects for a given month. Price is the mean of previous years for the selected month.
 
 ```
   [
