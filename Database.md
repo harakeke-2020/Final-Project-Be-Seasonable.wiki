@@ -8,7 +8,7 @@ Locations: `PATH`
 
 RETURNS Array of food Objects for a given month. Price is the mean of previous years for the selected month.
 
-```js
+```
   [
     {
       id: 2,
@@ -19,10 +19,7 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       image: '/path',
       nzGrown: true,
       lastMonth: 7,
-      firstMonth: 3
-      details: ' Are good. '
-      
-
+      firstMonth: 3   
     },
     {
       id: 3,
@@ -34,26 +31,27 @@ RETURNS Array of food Objects for a given month. Price is the mean of previous y
       nzGrown: true,
       lastMonth: 9,
       firstMonth: 4,
-      details: ' Yummy '
     }
   ]
 ```
 
-`getFoodDetails`  
+`getFoodDetails(month, id)`  
 
-RETURNS: food object for selected food and month from foods and prices tables.
+RETURNS: food object for selected food (from id) and month (from month) from joined foods and prices tables.
 
-```js
+```
 {
   id: 1,
   name: Apple,
+  reoName: Aporo,
+  month: 2,
   price: 1.25,
   image: '/path',
   nzGrown: true
   lastMonth: 1,
   firstMonth: 6,
   details: 'grown locally',
-  image: '/apples.png',
+  averagePrice: $2.50,
   infoLink: 'facts',
   chart: 'WNZOpEoBKRyz4hBh-kpiumjjAxI9LmsSz'
 }
