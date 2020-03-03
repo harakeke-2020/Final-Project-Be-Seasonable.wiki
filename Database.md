@@ -58,7 +58,7 @@ RETURNS: food object for selected month(month) and food(id) from joined foods an
 ```
 # Notes on writing DB Functions
 
-!!! Be sure to convert the following column names in the db functions:
+1. Be sure to convert the following column names in the db functions:
 * `reo_name` as `reoName`
 * `nz_grown` as `nzGrown`
 * `last_month` as `lastMonth`
@@ -66,5 +66,5 @@ RETURNS: food object for selected month(month) and food(id) from joined foods an
 * `average_price` as `averagePrice`
 * `info_link` as `infoLink`
 
-!!! Used testEnvironment.js in db folder to create tests. 
+2. Used testEnvironment.js in db folder to create tests. 
 
